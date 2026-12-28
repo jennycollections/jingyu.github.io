@@ -23,7 +23,7 @@ body {
   flex-direction:column;
   color:var(--ink);
   font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
-  background:#fff;
+  background:#f8fbff;
 }
 a {
   color:inherit;
@@ -113,7 +113,6 @@ button:focus-visible,a:focus-visible,select:focus-visible {
 
 /* Home */
 .hero {
-  background:linear-gradient(115deg,#f8fbff,#e6f0f9);
   border-bottom:1px solid var(--line);
   position:relative;
   overflow:hidden;
@@ -213,12 +212,10 @@ h2 {
 
 /* Section backgrounds and project library */
 #about {
-  background:linear-gradient(120deg,#f8fbff 0%,#edf4fa 58%,#e6f0f9 100%);
   border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);
 }
 #projects {
-  background:var(--soft);
   border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);
 }
@@ -476,7 +473,6 @@ h2 {
 
 /* Contact and footer */
 .contact {
-  background:linear-gradient(135deg,#f8fbff 0%,#edf4fa 55%,#e6f0f9 100%);
   color:var(--ink);
   border-top:1px solid var(--line);
 }
@@ -555,7 +551,6 @@ footer .container {
 
 /* Notes and insights */
 .notes-page {
-  background:linear-gradient(120deg,#f8fbff 0%,#f1f6fb 100%);
   border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);
 }
