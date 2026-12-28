@@ -34,13 +34,78 @@
 
 <section class="page" id="about">
   <div class="container about-wrap">
-    <div class="about-trio">
-      <aside class="about-photo"><div class="avatar">J<img src="jenny.jpg" alt="Jenny" onerror="this.remove()"></div><div class="cap"><b>Jenny</b><span id="aboutCardRole"></span><span id="aboutCardPlace"></span></div></aside>
-      <div class="stat-grid" id="statGrid"></div>
-      <div class="about-text">
-        <div class="kicker" id="aboutKicker">About Me</div>
-        <h2 id="aboutTitle">I turn business questions into data-backed decisions.</h2>
-        <p class="about-lead" id="aboutP1">I studied Management &amp; Digital Technology (M.Sc.) at the Technical University of Munich (TUM). I work across the full analysis chain: collecting and cleaning data, exploring it, modelling it, and turning the results into a clear recommendation. I take ownership of problems and manage multiple tasks in the workplace.</p>
+    <div class="about-bento">
+      <article class="about-profile">
+        <img class="profile-portrait" src="jenny.jpg" alt="Jingyu (Jenny)">
+        <div class="profile-identity">
+          <h2>Jingyu (Jenny)</h2>
+          <p class="profile-role">IT Project Manager | Data Analyst</p>
+          <div class="profile-degrees">
+            <span>M.Sc. Management &amp; Digital Technology</span>
+            <span>B.B.A. Financial Management</span>
+          </div>
+        </div>
+        <div class="profile-bio">
+          <h3 id="aboutKicker">About Me</h3>
+          <p id="aboutP1">I ranked in approximately the top 0.5% of 130,000 candidates in China's National College Entrance Examination (Gaokao) and completed my master's degree at the Technical University of Munich (TUM) at the age of 25.</p>
+          <p id="aboutP2">My focus is on digital business process optimization and AI-driven workflow automation, with the goal of reducing manual work and delivering measurable improvements in operational efficiency.</p>
+        </div>
+      </article>
+      <div class="about-column about-column-middle">
+        <div class="bento-tile bento-experience">
+          <div class="bento-stat" id="statYearsValue">—</div>
+          <h3 class="bento-stat-label" data-about-text="statYears">Years of experience</h3>
+        </div>
+        <a class="bento-tile bento-impact bento-prediction" id="priceHighlight" href="#project/second-hand-car-price-prediction">
+          <div class="bento-top">
+            <span class="bento-label" data-about-text="priceCategory">Predictive analytics</span>
+            <span class="bento-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="bento-ring" style="--progress:90%">
+            <div class="ring-center">
+              <strong>0.90</strong>
+              <span data-about-text="priceMetric">R² score</span>
+            </div>
+          </div>
+          <div class="bento-impact-copy">
+            <h3 data-about-text="priceTitle">Used Car Price Prediction</h3>
+            <p data-about-text="priceSubtitle">Random Forest Regression</p>
+          </div>
+        </a>
+        <div class="bento-tile bento-methods">
+          <div class="bento-stat" id="statMethodsValue">—</div>
+          <h3 class="bento-stat-label" data-about-text="statMethods">Methods &amp; techniques</h3>
+        </div>
+      </div>
+      <div class="about-column about-column-right">
+        <div class="bento-tile bento-projects">
+          <div class="bento-stat" id="statProjectsValue">—</div>
+          <h3 class="bento-stat-label" data-about-text="statProjects">Data projects</h3>
+        </div>
+        <div class="bento-tile bento-impact bento-workflow">
+          <div class="bento-top">
+            <span class="bento-label" data-about-text="workflowCategory">Process optimization</span>
+          </div>
+          <div class="bento-ring" style="--progress:87.804878%">
+            <div class="ring-center">
+              <strong>−88%</strong>
+              <span data-about-text="workflowMetric">Processing time</span>
+            </div>
+          </div>
+          <div class="bento-impact-copy">
+            <h3 data-about-text="workflowTitle">Data Workflow Optimization</h3>
+            <p data-about-text="workflowSubtitle">82 min → 10 min</p>
+          </div>
+        </div>
+        <div class="bento-tile bento-education">
+          <span class="bento-label" data-about-text="educationCategory">Education</span>
+          <!-- TUM logo: Wikimedia Commons, File:Logo of the Technical University of Munich.svg -->
+          <img class="tum-logo" src="tum.svg" alt="TUM" width="408" height="212">
+          <div>
+            <h3 data-about-text="universityName">Technical University of Munich</h3>
+            <p>M.Sc. Management &amp; Digital Technology</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
