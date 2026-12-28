@@ -40,21 +40,36 @@ function toggleFilterGroupView(key,index){const root=filterConfig[key].element,g
 function toggleFilterGroup(key,index,checked){const group=filterConfig[key].groups[index];groupValues(group).forEach(v=>checked?selectedFilters[key].add(v):selectedFilters[key].delete(v));renderAllFilters();renderProjects();}
 function toggleFilterValue(key,value,checked){checked?selectedFilters[key].add(value):selectedFilters[key].delete(value);renderAllFilters();renderProjects();}
 function sortFilters(){const loc=lang==='de'?'de':'en',cmp=(x,y)=>term(x).localeCompare(term(y),loc,{sensitivity:'base'});Object.values(filterConfig).forEach(c=>{c.groups.forEach(g=>g.items.sort(cmp));c.groups.sort((a,b)=>cmp(a.name,b.name));});}
-// About-page numbers. Years of experience: counted from 01.04.2024 (start of studies and study projects at TUM). Projects and methods: counted from the projects list below.
-// Highlight card: shows every project that has a "highlight" field (value + label), rotating every 5 seconds.
-let hlTimer=null,hlIndex=0;
-function renderStats(){const t=I18N[lang];
-  const years=((Date.now()-START_DATE)/(365.25*864e5)).toFixed(1);
-  const methods=new Set(projects.flatMap(p=>p.methods||[])).size;
-  const cards=[[years,t.statYears],[projects.length,t.statProjects],[methods,t.statMethods]].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
-  const hasHl=projects.some(p=>p.highlight);
-  document.getElementById("statGrid").innerHTML=cards+(hasHl?`<div class="stat stat-hl" id="statHighlight" role="button" tabindex="0"></div>`:"");
-  clearInterval(hlTimer);if(!hasHl)return;showHighlight();
-  if(!matchMedia("(prefers-reduced-motion: reduce)").matches)hlTimer=setInterval(()=>{const el=document.getElementById("statHighlight");if(!el)return;el.classList.add("fade");setTimeout(()=>{hlIndex++;showHighlight();el.classList.remove("fade");},350);},5000);}
-function showHighlight(){const list=projects.filter(p=>p.highlight).sort((a,b)=>(a.highlight.rank||9)-(b.highlight.rank||9)),el=document.getElementById("statHighlight");if(!el||!list.length)return;const p=list[hlIndex%list.length],h=p.highlight;
-  el.innerHTML=`<b>${escapeHtml(h.value)}</b><span>${escapeHtml(lang==="de"?(h.labelDe||h.label):h.label)}</span>`;
-  el.onclick=()=>{showPage("projects");openProject(p.id);};el.onkeydown=e=>{if(e.key==="Enter")el.onclick();};}
-function renderAbout(){const t=I18N[lang],set=(id,v)=>{const e=document.getElementById(id);if(e)e.innerHTML=v;};set("aboutCardRole",t.aboutCardRole);set("aboutCardPlace",t.aboutCardPlace);}
+// About-page numbers: experience is counted from the start of TUM studies and study projects.
+function renderStats(){
+  const years = ((Date.now() - START_DATE) / (365.25 * 864e5)).toFixed(1);
+  const methods = new Set(projects.flatMap(p => p.methods || [])).size;
+  document.getElementById("statYearsValue").textContent = years;
+  document.getElementById("statProjectsValue").textContent = projects.length;
+  document.getElementById("statMethodsValue").textContent = methods;
+}
+function renderAbout(){
+  const t = I18N[lang];
+  document.querySelectorAll("#about [data-about-text]").forEach(el => {
+    const value = t[el.dataset.aboutText];
+    if (value !== undefined) el.innerHTML = value;
+  });
+  const link = document.getElementById("priceHighlight");
+  const project = projects.find(p => p.id === "second-hand-car-price-prediction");
+  link.querySelector(".bento-arrow").hidden = !project;
+  if (!project) {
+    link.removeAttribute("href");
+    link.onclick = null;
+    return;
+  }
+  link.setAttribute("href", "#project/" + project.id);
+  link.onclick = event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    showPage("projects");
+    openProject(project.id);
+  };
+}
 function renderAllFilters(){sortFilters();Object.keys(filterConfig).forEach(renderFilter);}
 function selectedProjects(){
   return projects.filter(p=>{
