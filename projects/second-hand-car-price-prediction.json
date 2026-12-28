@@ -2,9 +2,9 @@
   "id": "second-hand-car-price-prediction",
   "highlight": {
     "rank": 2,
-    "value": "~90%",
-    "label": "accuracy of the Random Forest price model",
-    "labelDe": "Genauigkeit des Random-Forest-Preismodells"
+    "value": "0.90",
+    "label": "R² score of the Random Forest price model",
+    "labelDe": "R²-Wert des Random-Forest-Preismodells"
   },
   "name": "Second-Hand Car Price Prediction",
   "summary": "Prepare a large vehicle listings dataset and compare machine-learning models for used-car price prediction.",
@@ -43,8 +43,8 @@
     "Mithilfe explorativer Datenanalyse und Feature Engineering die Einflussfaktoren auf Gebrauchtwagenpreise identifizieren.",
     "Mehrere Modelle trainieren und bewerten, darunter Decision Tree, Random Forest, XGBoost und ein künstliches neuronales Netz, und ihre Prognoseleistung vergleichen."
   ],
-  "findings": "The Random Forest model achieved the best performance, with approximately 90% accuracy.",
-  "findingsDe": "Das Random-Forest-Modell erzielte die beste Leistung mit einer Genauigkeit von ungefähr 90 %.",
+  "findings": "The Random Forest regression model achieved the best performance, with an R² score of approximately 0.90.",
+  "findingsDe": "Das Random-Forest-Regressionsmodell erzielte die beste Leistung mit einem R²-Wert von ungefähr 0,90.",
   "resources": [
     {
       "name": "Dataset",

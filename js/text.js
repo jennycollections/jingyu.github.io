@@ -23,12 +23,12 @@ I18N.de.location = "";
 I18N.de.locationValue = "";
 
 I18N.en.aboutTitle="I turn business questions into data-backed decisions.";
-I18N.en.about1="I studied Management &amp; Digital Technology (M.Sc.) at the Technical University of Munich (TUM). I work across the full analysis chain: collecting and cleaning data, exploring it, modelling it, and turning the results into a clear recommendation. I take ownership of problems and manage multiple tasks in the workplace.";
-I18N.en.about2="I combine classical analytical tools with emerging generative AI, especially where analysis can support business understanding and decision-making.";
+I18N.en.about1="I ranked in approximately the top 0.5% of 130,000 candidates in China's National College Entrance Examination (Gaokao) and completed my master's degree at the Technical University of Munich (TUM) at the age of 25.";
+I18N.en.about2="My focus is on digital business process optimization and AI-driven workflow automation, with the goal of reducing manual work and delivering measurable improvements in operational efficiency.";
 I18N.en.about3="I work independently, ask for support when needed, and manage several projects in parallel.";
 I18N.de.aboutTitle="Ich mache aus Geschäftsfragen datenbasierte Entscheidungen.";
-I18N.de.about1="Ich habe Management &amp; Digital Technology (M.Sc.) an der Technischen Universität München (TUM) studiert. Ich decke die gesamte Analysekette ab: Daten erheben und bereinigen, explorieren, modellieren und die Ergebnisse in eine klare Empfehlung übersetzen. Ich übernehme Verantwortung für Probleme und manage mehrere Aufgaben im Arbeitsalltag.";
-I18N.de.about2="Ich verbinde klassische Analysewerkzeuge mit neuer generativer KI, besonders dort, wo Analysen Geschäftsverständnis und Entscheidungen unterstützen.";
+I18N.de.about1="Bei der chinesischen Hochschulaufnahmeprüfung (Gaokao) gehörte ich zu den besten rund 0,5 % von 130.000 Teilnehmenden. Mit 25 Jahren schloss ich mein Masterstudium an der Technischen Universität München (TUM) ab.";
+I18N.de.about2="Mein Schwerpunkt liegt auf der digitalen Optimierung von Geschäftsprozessen und der KI-gestützten Workflow-Automatisierung. Mein Ziel ist es, manuelle Arbeit zu reduzieren und messbare Effizienzsteigerungen zu erzielen.";
 I18N.de.about3="Ich arbeite eigenständig, hole bei Bedarf Unterstützung ein und koordiniere mehrere Projekte parallel.";
 I18N.en.statProjects="Data projects";I18N.en.statIndustries="Industries";I18N.en.statApproaches="Analytics approaches";I18N.en.statTools="Tools &amp; technologies";
 I18N.de.statProjects="Datenprojekte";I18N.de.statIndustries="Branchen";I18N.de.statApproaches="Analyseansätze";I18N.de.statTools="Tools &amp; Technologien";
@@ -36,3 +36,31 @@ I18N.de.statProjects="Datenprojekte";I18N.de.statIndustries="Branchen";I18N.de.s
 I18N.en.aboutCardRole="M.Sc. Management &amp; Digital Technology · TUM";I18N.en.aboutCardPlace="Based in Germany";I18N.en.aboutTimelineTitle="Education &amp; experience";I18N.en.aboutToolsTitle="Toolkit";
 I18N.de.aboutCardRole="M.Sc. Management &amp; Digital Technology · TUM";I18N.de.aboutCardPlace="Standort: Deutschland";I18N.de.aboutTimelineTitle="Ausbildung &amp; Erfahrung";I18N.de.aboutToolsTitle="Toolkit";
 I18N.en.statYears="Years of experience";I18N.en.statMethods="Methods &amp; techniques";I18N.de.statYears="Jahre Erfahrung";I18N.de.statMethods="Methoden &amp; Techniken";
+
+
+
+// About-page Bento modules. The two project outcomes remain visible instead of rotating.
+Object.assign(I18N.en, {
+  priceCategory: "Predictive analytics",
+  priceMetric: "R² score",
+  priceTitle: "Used Car Price Prediction",
+  priceSubtitle: "Random Forest Regression",
+  workflowCategory: "Process optimization",
+  workflowMetric: "Processing time",
+  workflowTitle: "Data Workflow Optimization",
+  workflowSubtitle: "82 min → 10 min",
+  educationCategory: "Education",
+  universityName: "Technical University of Munich"
+});
+Object.assign(I18N.de, {
+  priceCategory: "Prädiktive Analytik",
+  priceMetric: "R²-Wert",
+  priceTitle: "Gebrauchtwagenpreis-Prognose",
+  priceSubtitle: "Random-Forest-Regression",
+  workflowCategory: "Prozessoptimierung",
+  workflowMetric: "Verarbeitungszeit",
+  workflowTitle: "Optimierung des Datenworkflows",
+  workflowSubtitle: "82 Min. → 10 Min.",
+  educationCategory: "Ausbildung",
+  universityName: "Technische Universität München"
+});
