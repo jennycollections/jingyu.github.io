@@ -15,7 +15,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）是一种通过检�
 
 这一过程通常不需要重新训练模型，而是通过动态补充 Context（上下文）来影响模型的输出。
 
-<img width="2286" height="1026" alt="image" src="https://github.com/user-attachments/assets/dcf12bf4-1d4e-414d-b6c9-d7e2f035f8bf" />
+![End-to-End AI Workflow](https://github.com/user-attachments/assets/dcf12bf4-1d4e-414d-b6c9-d7e2f035f8bf)
 
 ## How does RAG work?
 
