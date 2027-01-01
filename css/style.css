@@ -645,6 +645,14 @@ footer .container {
   color: var(--blue);
   text-decoration: underline;
 }
+.note-detail .note-body img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 28px auto;
+  border-radius: 8px;
+}
 @media (max-width: 600px) {
   .note-detail .note-title { font-size: 28px; }
   .note-detail .note-body { font-size: 16px; }
